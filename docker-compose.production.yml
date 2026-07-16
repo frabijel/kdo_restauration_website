@@ -1,0 +1,23 @@
+services:
+  client:
+    build: !reset null
+    image: ghcr.io/${GITHUB_OWNER:?}/${APP_NAME:?}/frontend:latest
+    ports:
+      - "5173:5173"
+    logging:
+      options: tag:${APP_NAME}-client
+
+  nginx:
+    build: !reset null
+    image: ghcr.io/${GITHUB_OWNER:?}/${APP_NAME:?}/frontend:latest
+    environment:
+      - HOSTNAME=§{HOSTNAME-http://localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - client
+    networks:
+      - kdo_restauration_network
+    logging:
+      options: tag:${APP_NAME}-nginx

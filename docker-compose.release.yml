@@ -1,0 +1,44 @@
+# production override of docker-compose.yml
+
+services:
+  # version tags
+  frontend: &frontend_prod_definition
+    build:
+      target: prod
+    image: ghcr.io/${GITHUB_OWNER:?}/${APP_NAME:?}/frontend:${APP_VERSION?} # prevent accidential pushes with invalid domainname
+
+  nginx: &nginx_prod_definition
+    build:
+      target: prod
+    image: ghcr.io/${GITHUB_OWNER:?}/${APP_NAME:?}/nginx:${APP_VERSION?} # prevent accidential pushes with invalid domainname
+
+  # ===== latest tags =====
+  # Note: uses combination of fragments and extends as each only covers the
+  #       exact configuration at that step rather than the merged config
+  #       at that step with all previous compose files merged in
+  # - *_prod_definition - fragments: https://docs.docker.com/compose/compose-file/10-fragments/
+  # - extends - element: https://docs.docker.com/compose/compose-file/05-services/#extends
+  #
+  # Note: "latest" is not automatically determined by comparing available
+  #       version numbers, to use it it has to be specifically created
+  #
+  # Note: current approach is based on a stackoverflow article and a
+  #       github issue discussion. It should work for now, but has the
+  #       limitation of individual digests for Version and latest image
+  #       which should actually be equal and just have different tags
+  # - stackoverflow: https://stackoverflow.com/questions/47327979/how-to-use-multiple-image-tags-with-docker-compose
+  # - Github-Issue: https://github.com/docker/compose/issues/4976
+
+  frontend-latest:
+    extends:
+      file: docker-compose.yml
+      service: frontend
+    <<: *frontend_prod_definition
+    image: ghcr.io/${GITHUB_OWNER:?}/${APP_NAME:?}/frontend:latest # prevent accidential pushes with invalid domainname
+
+  nginx-latest:
+    extends:
+      file: docker-compose.yml
+      service: nginx
+    <<: *nginx_prod_definition
+    image: ghcr.io/${GITHUB_OWNER:?}/${APP_NAME:?}/nginx:latest # prevent accidential pushes with invalid domainname

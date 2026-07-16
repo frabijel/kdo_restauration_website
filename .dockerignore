@@ -1,0 +1,13 @@
+dist
+build
+.cache
+
+.env
+
+.git
+.gitignore
+
+Dockerfile
+docker-compose.yml
+
+README.md

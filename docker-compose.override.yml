@@ -1,0 +1,24 @@
+services:
+  client:
+    build:
+      target: ${DEV_TARGET_NGINX_CLIENT:?}
+    container_name: ${APP_NAME:?}-client
+    volumes:
+      - "./client/src:app/src"
+      - "./client/public:/app/public"
+      - "./client/index.html:/app/index.html"
+    ports: -"5173:5173"
+
+  nginx:
+    build:
+      target: ${DEV_TARGET_NGINX_CLIENT:?}
+    container_name: ${APP_NAME:?}-nginx
+    environment:
+      - HOSTNAME=§{HOSTNAME-http://localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - client
+    networks:
+      - kdo_restauration_network
