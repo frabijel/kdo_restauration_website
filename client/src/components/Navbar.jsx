@@ -5,7 +5,6 @@ import {
     Typography,
     Button,
     Avatar,
-    IconButton,
 } from "@mui/material";
 
 import { Link } from "react-router-dom";
@@ -20,7 +19,7 @@ export const Navbar = () => {
 
     return (
         <AppBar
-            position="static"
+            position="sticky"
             elevation={0}
             sx={{
                 bgcolor: "primary.main",
@@ -44,7 +43,7 @@ export const Navbar = () => {
                     }}
                 >
                     <Avatar
-                        src="/profile.png"
+                        src="/Profil.jpg"
                         alt="Profile"
                         sx={{ width: 48, height: 48 }}
                     />
@@ -78,14 +77,14 @@ export const Navbar = () => {
                         Contact
                     </Button>
 
-                    {/* Theme Toggle */}
+                    {/* Theme Toggle 
                     <IconButton
                         onClick={toggleTheme}
                         color="inherit"
                         aria-label="Toggle light and dark mode"
                     >
                         {mode === "dark" ? <LightMode /> : <DarkMode />}
-                    </IconButton>
+                    </IconButton>*/}
                 </Box>
             </Toolbar>
         </AppBar>

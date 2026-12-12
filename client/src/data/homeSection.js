@@ -1,4 +1,4 @@
-export const homeSection = [
+export const homeTitle = [
     {
         id: 1,
         title: "Katrin Diesing-Otto, MA",
