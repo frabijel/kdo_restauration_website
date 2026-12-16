@@ -1,0 +1,28 @@
+<mxfile host="65bd71144e">
+    <diagram id="AyVluUFd2a4ujv0NKCfa" name="Page-1">
+        <mxGraphModel dx="1477" dy="552" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="tLKc9YM7Ltahn9hXf82C-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Home" vertex="1">
+                    <mxGeometry height="60" width="120" x="110" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="tLKc9YM7Ltahn9hXf82C-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Über mich" vertex="1">
+                    <mxGeometry height="60" width="120" x="260" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="tLKc9YM7Ltahn9hXf82C-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Kontakt" vertex="1">
+                    <mxGeometry height="60" width="120" x="410" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="tLKc9YM7Ltahn9hXf82C-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sachverständige" vertex="1">
+                    <mxGeometry height="60" width="120" x="260" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="tLKc9YM7Ltahn9hXf82C-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Referenzen" vertex="1">
+                    <mxGeometry height="60" width="120" x="260" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="tLKc9YM7Ltahn9hXf82C-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Kontakt" vertex="1">
+                    <mxGeometry height="60" width="120" x="590" y="70" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
