@@ -7,12 +7,14 @@ const palette = {
         background: {
             default: "#F7F7F7",
             paper: "#FFFFFF",
+            tab: "#555",
         },
         text: {
             primary: "#373232",
             secondary: "#FFFF",
         },
         divider: "#E5E5E5",
+        tab: "#212121",
     },
 
     dark: {

@@ -18,3 +18,39 @@ a {
 #root {
     min-height: 100vh;
 }
+:root,
+[data-theme="light"] {
+    /* Primary */
+    --primary-main: #6d1c1c;
+
+    /* Background */
+    --background-default: #f7f7f7;
+    --background-paper: #ffffff;
+    --background-tab: #555555;
+
+    /* Text */
+    --text-primary: #373232;
+    --text-secondary: #ffffff;
+
+    /* Other */
+    --divider: #e5e5e5;
+    --tab: #212121;
+}
+
+[data-theme="dark"] {
+    /* Primary */
+    --primary-main: #6d1c1c;
+
+    /* Background */
+    --background-default: #171717;
+    --background-paper: #242424;
+    --background-tab: #555555;
+
+    /* Text */
+    --text-primary: #ffffff;
+    --text-secondary: #bdbdbd;
+
+    /* Other */
+    --divider: #424242;
+    --tab: #212121;
+}

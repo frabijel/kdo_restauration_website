@@ -20,8 +20,6 @@ export const MainLayout = () => {
                     component="main"
                     sx={{
                         flexGrow: 1,
-                        display: "flex",
-                        minHeight: 0,
                     }}
                 >
                     <Outlet />

@@ -1,0 +1,36 @@
+.about-tabs-container {
+    background-color: var(--background-paper);
+}
+
+.about-tabs .MuiTabs-flexContainer {
+    justify-content: center;
+    gap: 4px;
+}
+
+.about-tabs .MuiTab-root {
+    min-width: 120px;
+    padding: 0 16px;
+    color: var(--text-primary);
+    text-transform: none;
+    font-weight: 400;
+    font-family: "Lora", serif;
+}
+
+.about-tabs .Mui-selected {
+    color: var(--text-primary) !important;
+}
+
+.about-tabs .MuiTabs-indicator {
+    background-color: var(--secondary-main);
+    height: 2px;
+}
+
+.about-tab-content {
+    padding: 64px 80px;
+}
+
+@media (max-width: 900px) {
+    .about-tab-content {
+        padding: 32px 24px;
+    }
+}

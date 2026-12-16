@@ -1,3 +1,4 @@
+import "./styles/About.css";
 import { useState } from "react";
 import { Box, Tabs, Tab } from "@mui/material";
 import { AbooutImage } from "../components/About/AboutImage";
@@ -42,33 +43,17 @@ const tabContent = [
 
 export const About = () => {
     const [activeTab, setActiveTab] = useState(0);
-
     return (
         <Box>
             <AbooutImage />
             <AboutName />
-            {/* Tab Navigation */}
-            <Box sx={{ bgcolor: "#d9d9d9" }}>
+
+            <Box className="about-tabs-container">
                 <Tabs
+                    className="about-tabs"
                     value={activeTab}
                     onChange={(event, newValue) => setActiveTab(newValue)}
-                    variant="fullWidth"
                     centered
-                    sx={{
-                        "& .MuiTab-root": {
-                            color: "#212121",
-                            textTransform: "none",
-                            fontWeight: 400,
-                            fontFamily: "Lora",
-                        },
-                        "& .Mui-selected": {
-                            color: "#212121 !important",
-                        },
-                        "& .MuiTabs-indicator": {
-                            backgroundColor: "#555",
-                            height: "2px",
-                        },
-                    }}
                 >
                     {tabContent.map((tab, index) => (
                         <Tab key={index} label={tab.label} />
@@ -76,8 +61,7 @@ export const About = () => {
                 </Tabs>
             </Box>
 
-            {/* Tab Content */}
-            <Box sx={{ py: 8, px: { xs: 3, md: 10 } }}>
+            <Box className="about-tab-content">
                 {tabContent[activeTab].content}
             </Box>
         </Box>
