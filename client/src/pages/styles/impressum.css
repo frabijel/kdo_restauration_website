@@ -1,0 +1,50 @@
+.impressum-container {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.impressum-background {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 100%;
+    max-width: 2100px;
+    height: auto;
+
+    z-index: 0;
+}
+
+.impressum-text-container {
+    position: relative;
+    z-index: 2;
+
+    width: 50%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+
+    background-color: #f5f5f5;
+    overflow-y: auto;
+}
+
+/* Tablet and mobile */
+@media (max-width: 822px) {
+    .impressum-text-container {
+        width: 100%;
+    }
+}
+
+@media (min-width: 1921px) {
+    .impressum-container {
+        background-color: #ffff;
+    }
+    .impressum-background {
+        display: none;
+    }
+}

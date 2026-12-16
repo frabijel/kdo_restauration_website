@@ -43,7 +43,7 @@ export const Navbar = () => {
                     }}
                 >
                     <Avatar
-                        src="/Profil.jpg"
+                        src="/person/Profil.jpg"
                         alt="Profile"
                         sx={{ width: 48, height: 48 }}
                     />

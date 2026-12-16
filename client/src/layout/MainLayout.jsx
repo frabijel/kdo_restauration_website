@@ -11,7 +11,7 @@ export const MainLayout = () => {
                 sx={{
                     display: "flex",
                     flexDirection: "column",
-                    minHeight: "100vh",
+                    minHeight: "100dvh",
                 }}
             >
                 <Navbar />
@@ -20,6 +20,8 @@ export const MainLayout = () => {
                     component="main"
                     sx={{
                         flexGrow: 1,
+                        display: "flex",
+                        minHeight: 0,
                     }}
                 >
                     <Outlet />

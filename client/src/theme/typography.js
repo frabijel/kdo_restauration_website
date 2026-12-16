@@ -20,6 +20,7 @@ const typography = {
         lineHeight: 1.3,
     },
     h4: {
+        fontFamily: '"Lora", Georgia, serif',
         fontSize: "1.375rem",
         fontWeight: 600,
         lineHeight: 1.4,
@@ -30,6 +31,7 @@ const typography = {
         fontWeight: 200,
     },
     h6: {
+        fontFamily: '"Lora", Georgia, serif',
         fontSize: "1.1rem",
         fontWeight: 200,
     },

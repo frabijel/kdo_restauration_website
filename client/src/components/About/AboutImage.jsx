@@ -21,7 +21,7 @@ export const AbooutImage = () => {
         >
             <Box
                 component="img"
-                src="../../public/Uhr_close.jpg"
+                src="../../public/projects/Uhr_close.jpg"
                 alt="Uhr"
                 sx={{
                     width: "100%",

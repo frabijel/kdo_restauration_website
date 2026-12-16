@@ -1,7 +1,7 @@
 import { Box, Grid } from "@mui/material";
 import { HomeImage } from "../components/HomeImage.jsx";
 import { HomeTitle } from "../components/HomeTitle.jsx";
-
+import "./styles/home.css";
 export const Home = () => {
     return (
         <Box
@@ -21,6 +21,8 @@ export const Home = () => {
             >
                 <HomeImage />
                 <HomeTitle />
+
+                <div className="container-home">Just for testin</div>
             </Grid>
         </Box>
     );
