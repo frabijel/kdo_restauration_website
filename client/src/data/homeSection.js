@@ -4,7 +4,7 @@ export const homeTitle = [
         title: "Katrin Diesing-Otto, MA",
         text: [
             "Kunshistorikerin",
-            "Restauration",
+            "Restaurierung",
             "Private Sachverständige für Möbel und Holzobjekte",
         ],
         image: "/title-images/1280px-Schreibkabinett.jpg",

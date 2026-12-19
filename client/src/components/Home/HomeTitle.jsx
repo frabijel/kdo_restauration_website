@@ -1,5 +1,5 @@
 import { Box, Grid, Typography } from "@mui/material";
-import { homeTitle } from "../data/homeSection";
+import { homeTitle } from "../../data/homeSection.js";
 
 export const HomeTitle = () => {
     return (

@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="AyVluUFd2a4ujv0NKCfa" name="Page-1">
-        <mxGraphModel dx="1477" dy="552" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
+        <mxGraphModel dx="1020" dy="632" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="2339" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -11,16 +11,55 @@
                     <mxGeometry height="60" width="120" x="260" y="70" as="geometry"/>
                 </mxCell>
                 <mxCell id="tLKc9YM7Ltahn9hXf82C-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Kontakt" vertex="1">
-                    <mxGeometry height="60" width="120" x="410" y="70" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="1120" y="80" as="geometry"/>
                 </mxCell>
-                <mxCell id="tLKc9YM7Ltahn9hXf82C-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sachverständige" vertex="1">
-                    <mxGeometry height="60" width="120" x="260" y="150" as="geometry"/>
+                <mxCell id="tLKc9YM7Ltahn9hXf82C-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Inhalt sachverständige" vertex="1">
+                    <mxGeometry height="60" width="120" x="960" y="160" as="geometry"/>
                 </mxCell>
                 <mxCell id="tLKc9YM7Ltahn9hXf82C-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Referenzen" vertex="1">
-                    <mxGeometry height="60" width="120" x="260" y="230" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="260" y="150" as="geometry"/>
                 </mxCell>
-                <mxCell id="tLKc9YM7Ltahn9hXf82C-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Kontakt" vertex="1">
-                    <mxGeometry height="60" width="120" x="590" y="70" as="geometry"/>
+                <mxCell id="tLKc9YM7Ltahn9hXf82C-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Veröffentlichenungen" vertex="1">
+                    <mxGeometry height="60" width="120" x="480" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Kunshistorikerin" vertex="1">
+                    <mxGeometry height="60" width="120" x="810" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Restaurierung" vertex="1">
+                    <mxGeometry height="60" width="120" x="640" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sanssouci-&lt;br&gt;Veröffentlichungen" vertex="1">
+                    <mxGeometry height="60" width="120" x="480" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Sachverständige" vertex="1">
+                    <mxGeometry height="60" width="120" x="960" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Vita" vertex="1">
+                    <mxGeometry height="60" width="120" x="260" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(85, 85, 85); font-family: Roboto; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Spezialgebiete:&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; color: rgb(85, 85, 85); font-family: Roboto; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;color: rgb(85, 85, 85); font-family: Roboto; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Möbel in Boulle-Technik&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; color: rgb(85, 85, 85); font-family: Roboto; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;color: rgb(85, 85, 85); font-family: Roboto; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;friderizianische Möbel und Interieurs&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; color: rgb(85, 85, 85); font-family: Roboto; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;color: rgb(85, 85, 85); font-family: Roboto; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Berliner Möbel bis 1850&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: start; background-color: rgb(255, 255, 255); color: rgb(85, 85, 85);&quot;&gt;&lt;font color=&quot;#555555&quot; face=&quot;Roboto&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;https://diesing-otto.de/start/sachverstaendige/&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="140" width="230" x="300" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Patina" vertex="1">
+                    <mxGeometry height="60" width="120" x="810" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Möbel1" vertex="1">
+                    <mxGeometry height="60" width="120" x="645" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Möbel2" vertex="1">
+                    <mxGeometry height="60" width="120" x="645" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="..." vertex="1">
+                    <mxGeometry height="60" width="120" x="645" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Restaurierungsethik" vertex="1">
+                    <mxGeometry height="60" width="120" x="810" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Restaurierungsgeschichte" vertex="1">
+                    <mxGeometry height="60" width="120" x="810" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="pnaH7oqfTC8N_2psEFWJ-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="https://diesing-otto.de/moebel-in-boulle-technik/" vertex="1">
+                    <mxGeometry height="60" width="120" x="645" y="400" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>

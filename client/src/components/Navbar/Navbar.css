@@ -1,0 +1,53 @@
+.nav-button {
+    font-family: "Arial", serif;
+    font-weight: 400;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    text-transform: none;
+
+    color: var(--background-default);
+    background: transparent;
+
+    border: none;
+    padding: 8px 16px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    position: relative;
+    transition: color 200ms ease;
+}
+
+/* Underline */
+.nav-button::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    left: 50%;
+
+    width: 0;
+    height: 2px;
+
+    background-color: var(--background-default);
+
+    transform: translateX(-50%);
+    transition: width 250ms ease;
+}
+
+/* Hover */
+.nav-button:hover {
+    color: var(--background-default) !important;
+    background: transparent !important;
+}
+
+.nav-button:hover::after {
+    width: 100%;
+}
+
+/* Selected route */
+.nav-button.active {
+    color: var(--background-default) !important;
+    background-color: transparent !important;
+}
+
+.nav-button.active::after {
+    width: 100%;
+}

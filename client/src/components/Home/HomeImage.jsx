@@ -1,6 +1,6 @@
 import { Box, Grid } from "@mui/material";
 import React from "react";
-import { homeTitle } from "../data/homeSection";
+import { homeTitle } from "../../data/homeSection";
 
 export const HomeImage = () => {
     return (

@@ -1,6 +1,6 @@
 import { Box, Grid } from "@mui/material";
-import { HomeImage } from "../components/HomeImage.jsx";
-import { HomeTitle } from "../components/HomeTitle.jsx";
+import { HomeImage } from "../components/Home/HomeImage.jsx";
+import { HomeTitle } from "../components/Home/HomeTitle.jsx";
 import "./styles/home.css";
 export const Home = () => {
     return (
