@@ -29,7 +29,7 @@
     background-color: var(--background-default);
 
     transform: translateX(-50%);
-    transition: width 250ms ease;
+    transition: width 300ms ease;
 }
 
 /* Hover */

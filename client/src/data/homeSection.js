@@ -3,7 +3,7 @@ export const homeTitle = [
         id: 1,
         title: "Katrin Diesing-Otto, MA",
         text: [
-            "Kunshistorikerin",
+            "Kunsthistorikerin",
             "Restaurierung",
             "Private Sachverständige für Möbel und Holzobjekte",
         ],
