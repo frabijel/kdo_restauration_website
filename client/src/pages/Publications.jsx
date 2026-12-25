@@ -1,6 +1,6 @@
 import * as React from "react";
 import Avatar from "@mui/material/Avatar";
-import { lectures, publications } from "../data/publications";
+import { lectures, publications, research } from "../data/publications";
 import ArticleOutlinedIcon from "@mui/icons-material/ArticleOutlined";
 import RecordVoiceOverOutlinedIcon from "@mui/icons-material/RecordVoiceOverOutlined";
 import "./styles/publications.css";
@@ -12,6 +12,7 @@ import {
     ListItemText,
     Divider,
     Typography,
+    Button,
 } from "@mui/material";
 
 export const Publications = () => {
@@ -157,6 +158,73 @@ export const Publications = () => {
                             </ListItem>
 
                             {index !== lectures.length - 1 && (
+                                <Divider className="publication-divider" />
+                            )}
+                        </React.Fragment>
+                    ))}
+                </List>
+            </section>
+            {/* Forschung */}
+            <section className="publications-group lectures-group">
+                <header className="publications-group-header">
+                    {/*<span className="publications-eyebrow">02 / VORTRÄGE</span>*/}
+
+                    <h2>Forschung</h2>
+                </header>
+
+                <List className="publication-list-container">
+                    {research.map((project, index) => (
+                        <React.Fragment key={project.id}>
+                            <ListItem className="publication-item">
+                                <ListItemAvatar className="publication-list-icon">
+                                    <img src={project.image} />
+                                    {/* TODO: Bildunterschrift einfügen*/}
+                                </ListItemAvatar>
+
+                                <ListItemText
+                                    className="publication-text"
+                                    primary={
+                                        <Typography className="publication-author">
+                                            {project.author}
+                                        </Typography>
+                                    }
+                                    secondary={
+                                        <>
+                                            <Typography
+                                                component="span"
+                                                className="publication-content"
+                                            >
+                                                {project.content}
+                                            </Typography>
+
+                                            {project.publisher && (
+                                                <Typography
+                                                    component="span"
+                                                    className="publication-content"
+                                                >
+                                                    {project.publisher}
+                                                </Typography>
+                                            )}
+
+                                            <Typography
+                                                component="span"
+                                                className="publication-date"
+                                            >
+                                                {project.date}
+                                                {project.city &&
+                                                    ` · ${project.city}`}
+                                            </Typography>
+                                        </>
+                                    }
+                                />
+                                {project.learnMore && <Button>Details</Button>}
+
+                                <span className="publication-number">
+                                    {String(index + 1).padStart(2, "0")}
+                                </span>
+                            </ListItem>
+
+                            {index !== research.length - 1 && (
                                 <Divider className="publication-divider" />
                             )}
                         </React.Fragment>

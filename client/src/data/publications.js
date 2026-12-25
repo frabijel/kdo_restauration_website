@@ -7,6 +7,8 @@ export const publications = [
             "Hrsg.: Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg",
         city: "Berlin",
         date: "2006",
+        image: "",
+        image_subtitle: "",
     },
     {
         author: "Katrin Diesing-Otto",
@@ -16,6 +18,8 @@ export const publications = [
             "Hrsg.: Kulturstiftung der Länder u. Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg",
         city: "Berlin/Potsdam",
         date: "2008",
+        image: "",
+        image_subtitle: "",
     },
     {
         author: "Katrin Diesing-Otto",
@@ -24,25 +28,29 @@ export const publications = [
         publisher: "",
         city: "Berlin",
         date: "2008",
+        image: "",
+        image_subtitle: "",
     },
 ];
 
 export const lectures = [
     {
-        author: "Katrin Otto",
-        content: "Vortrag zu Möebl 1 askdjfkjdkglj",
+        author: "Katrin Diesing-Otto",
+        content: "Patina - Kunstgeschichte für Gasthörer",
         publisher: "Freie Universität zu Berlin",
         city: "Berlin",
-        date: "2015",
+        date: "2010",
+        image: "",
+        image_subtitle: "",
     },
     {
         author: "Katrin Diesing-Otto",
         content:
-            "Furnier und Holzkonstruktion“ in: „Der französische Schreibtisch Friedrichs des Großen im Schloss Sanssouci in Potsdam",
-        publisher:
-            "Hrsg.: Kulturstiftung der Länder u. Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg",
-        city: "Berlin/Potsdam",
-        date: "2008",
+            "Kabinettschrank von 1690 - Einordnung des Sachwertes als Sachverständige",
+        publisher: "Verband der Restauratoren",
+        date: "07/2011",
+        image: "",
+        image_subtitle: "",
     },
     {
         author: "Katrin Diesing-Otto",
@@ -51,5 +59,21 @@ export const lectures = [
         publisher: "",
         city: "Berlin",
         date: "2008",
+        iaage: "",
+        image_subtitle: "",
+    },
+];
+
+export const research = [
+    {
+        author: "Katrin Diesing-Otto",
+        content:
+            "Ein internationales Forschungsprojekt, innitiiert durch die Getty Fondation in Los Angeles, rückt die Erhaltung dieser Wertvollen Objekte in den Mittelpunkt. Restauratoren und Kunsthistoriker begleiten mit Ihrem Wissen und Erfahrungen Restaurierungsprojekte des Bayerischen Nationalmuseums, in der Hoffnung, die Möglichkeiten der Restaurierung zu verbessern und im Vorfeld dem Verfall Einhalt zu gebieten.",
+        publisher: "",
+        city: "Berlin",
+        date: "2008",
+        learnMore: true,
+        image: "./public/projects/Publications/getty_Foundation_Kommode.jpg",
+        image_subtitle: "Kommode aus einem französischem Loireschloss, 19.Jh.",
     },
 ];
