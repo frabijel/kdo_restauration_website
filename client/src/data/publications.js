@@ -69,7 +69,7 @@ export const research = [
         author: "Katrin Diesing-Otto",
         content:
             "Ein internationales Forschungsprojekt, innitiiert durch die Getty Fondation in Los Angeles, rückt die Erhaltung dieser Wertvollen Objekte in den Mittelpunkt. Restauratoren und Kunsthistoriker begleiten mit Ihrem Wissen und Erfahrungen Restaurierungsprojekte des Bayerischen Nationalmuseums, in der Hoffnung, die Möglichkeiten der Restaurierung zu verbessern und im Vorfeld dem Verfall Einhalt zu gebieten.",
-        publisher: "",
+        publisher: "Bayerisches Nationalmuseum",
         city: "Berlin",
         date: "2008",
         learnMore: true,
